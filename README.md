@@ -519,8 +519,8 @@ Piochez librement. Plus vous montez, plus ça rapporte. Remplissez la colonne **
 | 🥇 | Ralenti de game over, panneau qui rebondit | 2.3 | fait |
 | 🥇 | Recul du vaisseau à chaque tir (le sprite recule puis revient) | Libre | fait |
 | 🥇 | Score flottant (« +100 ») qui monte et disparaît à la position de l'ennemi | Libre | fait |
-| 🥇 | Traînée derrière les tirs (`Line2D` ou particules) | Libre |  |
-| 🥇 | Shake plus doux avec `FastNoiseLite` au lieu de `randf_range` | Libre |  |
+| 🥇 | Traînée derrière les tirs (`Line2D` ou particules) | Libre | fait |
+| 🥇 | Shake plus doux avec `FastNoiseLite` au lieu de `randf_range` | Libre | fait |
 | 🥇 | Le fond défile plus vite quand la difficulté monte | Libre | fait |
 | 🥇 | Vibration dosée selon l'événement (tir, coup, mort) | Libre | fait |
 
@@ -532,5 +532,5 @@ Piochez librement. Plus vous montez, plus ça rapporte. Remplissez la colonne **
 
 - **Nom / Prénom** : Raso Enzo
 - **Vidéo avant / après** : déposez vos deux vidéos ou GIF dans `Rendu/` et affichez-les ici.
-- 
+  [▶️ Voir la vidéo de démonstration](<Rendu/Capture vidéo du 2026-11-30 13-59-34.mp4>)
 - **Ma carte de juice** : dans la colonne **Fait** de la [carte de juice](#24-carte-de-juice), mettez ✅ si vous l'avez fait, ❌ sinon (copiez-collez l'emoji). Pour chaque ✅, indiquez ici où (script, fonction).
